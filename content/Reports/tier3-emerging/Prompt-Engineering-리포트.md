@@ -2,47 +2,50 @@
 report_id: prompt-eng
 topic: 프롬프트 엔지니어링
 tier: tier3-emerging
-note_count: 92
-last_updated: "2026-10-15 06:01"
+note_count: 95
+last_updated: "2026-12-05 14:47"
 description: "프롬프트 패턴·기법·최신 사례"
 ---
 
 # 프롬프트 엔지니어링 트렌드 리포트
 
-> 노트 92개 기반 | 마지막 갱신: 2026-10-15 06:01
+> 노트 95개 기반 | 마지막 갱신: 2026-12-05 14:47
 
 # 프롬프트 엔지니어링 리포트
 
 ## 개요
-프롬프트 엔지니어링은 AI 모델과의 상호작용을 최적화하여 원하는 결과를 얻기 위한 기술입니다. 이 분야는 AI의 활용도를 높이고, 다양한 산업에서의 자동화 및 효율성을 증대시키는 데 중요한 역할을 합니다.
+프롬프트 엔지니어링은 AI 모델의 성능을 극대화하기 위해 사용자와 AI 간의 상호작용을 최적화하는 기술입니다. 최근 AI 기술의 발전과 함께 다양한 프롬프트 기법이 등장하면서, 콘텐츠 제작, 마케팅 전략 수립 등 여러 분야에서 그 중요성이 더욱 부각되고 있습니다.
 
 ## 핵심 내용
 | 기능/개념/특징 | 설명 |
 |----------------|------|
-| **프롬프트 패턴** | 다양한 상황에 맞춘 프롬프트 작성 기법 |
-| **AI 도구 활용** | Astra, Gemini, Google Omni 등 다양한 AI 도구와의 통합 |
-| **자동화** | 반복적인 작업을 AI를 통해 자동화하는 방법 |
-| **효율성 증대** | 프롬프트를 통해 작업의 효율성을 높이는 접근법 |
+| **쇼핑 숏폼 제작** | GPT-6 Astra를 활용하여 상품 홍보 대본 작성, 조회수 분석, 채널 성장 전략 수립 등 다양한 프롬프트 제공. |
+| **영상 편집 프롬프트** | Gemini를 통해 영상 구간 정리, 클립 후보 찾기, 후킹 문구 만들기 등 12개의 프롬프트 활용 가능. |
+| **자동화 도구 활용** | Astra를 통해 상품 주제, 이미지, 업로드 자동화, 조회수 모니터링 등의 작업을 자동화하는 방법 제시. |
+| **효율적인 요청 처리** | GPT-6 ASTRA 모델의 요청 명확성과 범위 설정의 중요성 강조. |
+| **루프 엔지니어링** | AI가 스스로 작업을 수행하도록 하는 접근 방식으로, 프롬프트를 통해 반복적인 작업 관리. |
 
 ## 최신 동향
-- **2026-10-15**: Astra를 활용한 쇼핑 숏폼 기획과 제작을 위한 8가지 활용 프롬프트 소개. [원문](https://www.threads.com/@quitting_time_lab/post/DeZtkMsjr9M)
-- **2026-10-07**: 제미나이를 활용한 숏폼 대본 작성 팁 공유. [원문](https://www.threads.com/@quitting_time_lab/post/Dd6nAcQEVZp)
-- **2026-09-28**: Opus 5.5 출시로 유튜브 쇼츠 영상 무한 생성 가능. [원문](https://www.threads.com/@ai__frontier/post/DdrNOH9DvDX)
+- **2026-12-05**: GPT-6 Astra의 성능을 활용한 다양한 홍보 및 쇼핑 숏폼 제작 프롬프트 소개.
+- **2026-10-15**: Astra를 활용한 쇼핑 숏폼 기획과 제작을 위한 8가지 활용 프롬프트 발표.
+- **2026-09-28**: Opus 5.5의 출시로 유튜브 쇼츠 영상 무한 생성 가능성 제시.
+- **2026-07-13**: 무료로 제공되는 3,600개 이상의 GPT Image 2 프롬프트 저장소 공개.
 
 ## 주요 인사이트
-- **효과적인 프롬프트 사용**: 조회수를 높이는 데 도움이 되는 프롬프트 사용법이 강조됨.
-- **AI 도구의 다양성**: 다양한 AI 도구를 활용한 프롬프트 작성법이 공유되고 있으며, 각 도구의 특성에 맞춘 접근이 필요함.
-- **커뮤니티의 피드백**: 사용자들이 프롬프트를 공유하고 개선하는 과정에서 긍정적인 반응이 이어지고 있음.
+- **효과적인 프롬프트 사용**: 조회수를 높이는 데 도움이 되는 다양한 프롬프트 기법이 공유되고 있으며, 사용자들은 이를 통해 콘텐츠 제작의 효율성을 높이고 있습니다.
+- **AI와의 상호작용 개선**: 프롬프트 작성 기술에 대한 실전 팁이 활발히 논의되고 있으며, AI의 잠재력을 최대한 활용하기 위한 다양한 접근 방식이 제시되고 있습니다.
 
 ## 관련 도구/링크
-- [Astra](https://www.threads.com/@quitting_time_lab/post/DeZtkMsjr9M)
-- [Gemini](https://www.threads.com/@quitting_time_lab/post/Dd6nAcQEVZp)
-- [Google Omni](https://www.threads.com/@formula.lab_/post/Dd395YuCZ-W)
-- [GitHub](https://www.threads.com/@specal1849/post/Dd57VyiEaG2)
+- [GitHub - 영상 제작에 필요한 AI 프롬프트](https://www.threads.com/@specal1849/post/Dd57VyiEaG2)
+- [무료 사이트 prompts3.kr](https://www.threads.com/@prompts3.kr/post/DaLDOrTkgA6)
+- [Chomex - 오픈소스 프롬프트 생성 도구](https://www.threads.com/@choi.openai/post/DXtljgcDPa-)
 
 ## 출처 노트 목록
 | 파일 | 저자 | 날짜 | 태그 |
 |------|------|------|------|
+| `261021_quitting_time_la_GPT-6-Astra의-성_03c96b.md` | @quitting_time_lab | 2026-12-05 | GPT-6, 쇼핑 숏폼, 마케팅 전략, 프롬프트 |
+| `261114_quitting_time_la_2027년을-대비한-AI-_a539ed.md` | @quitting_time_lab | 2026-12-05 | AI, 쇼핑, 숏폼, 프롬프트 |
+| `261031_yousungkyu222_사용자는-Gemini를-통_ac607f.md` | @yousungkyu222 | 2026-12-05 | 쇼츠, 영상 편집, 프롬프트, Gemini |
 | `261012_quitting_time_la_Astra를-활용한-쇼핑-_87414b.md` | @quitting_time_lab | 2026-10-15 | Astra, 쇼핑 숏폼, AI 도구, 자동화 |
 | `260930_quitting_time_la_제미나이를-활용한-숏폼-대_235032.md` | @quitting_time_lab | 2026-10-07 | 제미나이, 숏폼, 프롬프트, AI |
 | `260930_specal1849_영상-제작에-필요한-AI-_be7f15.md` | @specal1849 | 2026-10-07 | 영상 제작, AI, 프롬프트, GitHub |
@@ -70,6 +73,3 @@ description: "프롬프트 패턴·기법·최신 사례"
 | `u260505_choi.openai_Chomex는-오픈소스로-_ee6e92.md` | @choi.openai | 2026-05-05 | Chomex, Codex, 프롬프트, 오픈소스 |
 | `u260428_kim.channy_사용자가-아기의-다양한-표_d6bbb4.md` | @_kim.channy_ | 2026-04-28 | 이모티콘, AI, 프롬프트, 카카오톡 |
 | `u260428_choi.openai_최근-GPT의-이미지-활용_2046a3.md` | @choi.openai | 2026-04-28 | GPT, 이미지 생성, 프롬프트, 개인화 |
-| `u260428_dev_one_l_노트북LM을-사용할-때-효_b4cc0a.md` | @dev_one_l | 2026-04-28 | 프롬프트, AI, 노트북LM, 질문력 |
-| `u260428_yourgpt3650_ChatGPT의-협상가-모_e1040d.md` | @yourgpt3650 | 2026-04-28 | 협상, 프롬프트, ChatGPT, 연봉 |
-| `u260428_leesangin_n_Codex-Harness는_204d5e.md` | @leesangin_n | 2026-04-28 | Codex, 프롬프트, 프로젝트 관리, AI 개발 |

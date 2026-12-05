@@ -2,47 +2,54 @@
 report_id: gemini
 topic: Gemini
 tier: tier2-concepts
-note_count: 26
-last_updated: "2026-10-07 08:58"
+note_count: 27
+last_updated: "2026-12-05 14:46"
 description: "Google Gemini 계열 동향"
 ---
 
 # Gemini 트렌드 리포트
 
-> 노트 26개 기반 | 마지막 갱신: 2026-10-07 08:58
+> 노트 27개 기반 | 마지막 갱신: 2026-12-05 14:46
 
 # Gemini 동향 리포트
 
 ## 개요
-Gemini는 Google의 최신 AI 기술로, 다양한 기능과 응용 프로그램을 통해 사용자들에게 혁신적인 경험을 제공합니다. 특히, 영상 제작, 파일 생성, 게임 개발 등 여러 분야에서의 활용 가능성은 이 기술의 중요성을 더욱 부각시키고 있습니다.
+Google Gemini는 최신 AI 기술을 활용하여 다양한 작업을 자동화하고 효율성을 높이는 도구입니다. 특히 영상 제작, 파일 생성, 게임 개발 등 여러 분야에서의 활용 가능성이 주목받고 있어, AI 기술의 발전과 함께 Gemini의 중요성이 더욱 커지고 있습니다.
 
 ## 핵심 내용
-| 기능/개념/특징 | 설명 |
-|----------------|------|
-| AI 영상 제작 | Vids 앱을 통해 AI로 영상을 무료로 생성할 수 있는 기능 제공 |
-| 파일 생성 | 다양한 파일 형식(PDF, .docx 등)을 생성하고 다운로드 가능 |
-| AI 비서 기능 | Chrome 브라우저에 통합되어 정보 요약 및 작업 지원 |
-| 게임 개발 | Codex와 Gemini를 활용한 새로운 게임 개발 방식 소개 |
-| 자동화 워크플로우 | 회의록 작성 및 자료 기반 콘텐츠 생성 자동화 가능 |
+
+| 기능/개념       | 설명                                                         |
+|------------------|--------------------------------------------------------------|
+| 영상 제작        | 12개의 프롬프트를 통해 쇼츠 영상 제작 지원                |
+| AI 비서          | 크롬 브라우저에 통합된 AI 비서 기능으로 정보 요약 및 작업 지원 |
+| 파일 생성        | 다양한 파일 형식(PDF, .docx 등) 생성 및 다운로드 가능      |
+| 게임 개발        | Codex와 협업하여 브라우저에서 게임 개발 가능                |
+| 무료 영상 생성   | Vids 앱에서 AI 영상을 무료로 생성할 수 있는 기능 제공       |
+| 자동화           | 회의록 작성 및 자료 기반 콘텐츠 생성 자동화 지원            |
 
 ## 최신 동향
-- **2026-09-28**: AI를 활용한 짧은 영상 제작 방법 소개 및 프롬프트 제안 ([원문](https://www.threads.com/@bobpooh_official/post/DdUulumE-Km))
-- **2026-09-28**: 구글 Vids 앱에서 AI 영상을 무료로 생성할 수 있는 기능 발표 ([원문](https://www.threads.com/@the_pcher_pt/post/DdxUW8lH5O1))
-- **2026-05-17**: Codex와 Gemini를 활용한 새로운 게임 개발 방식 소개 ([원문](https://www.threads.com/@bamtolai/post/DYYlKb3HUoc))
-- **2026-05-05**: Gemini 앱에서 다양한 파일 형식 생성 및 다운로드 기능 출시 ([원문](https://www.threads.com/@choi.openai/post/DX4LEAVD042))
-- **2026-04-22**: Chrome 브라우저에 AI 비서 기능 'Gemini in Chrome' 도입 ([원문](https://www.threads.com/@choi.openai/post/DXXpVodE8Y6))
+
+- **2026-12-05**: Gemini를 통해 12개의 프롬프트를 활용하여 쇼츠 영상을 제작할 수 있는 기능 발표. [원문](https://www.threads.com/@yousungkyu222/post/DfJSJuAoOEO)
+- **2026-09-28**: AI를 활용한 짧은 영상 제작 방법 소개 및 프롬프트 제안. [원문](https://www.threads.com/@bobpooh_official/post/DdUulumE-Km)
+- **2026-09-28**: Gemini Omni 1.1 Flash 업데이트로 장면 연장 및 클립 길이 맞춤 기능 추가. [원문](https://www.threads.com/@the_pcher_pt/post/DdxUW8lH5O1)
+- **2026-05-05**: 다양한 파일 형식 생성 기능 출시. [원문](https://www.threads.com/@choi.openai/post/DX4LEAVD042)
+- **2026-04-22**: 크롬 브라우저에 AI 비서 기능 도입. [원문](https://www.threads.com/@choi.openai/post/DXXpVodE8Y6)
 
 ## 주요 인사이트
-- 사용자들은 Gemini를 활용한 자동화된 워크플로우에 대한 경험을 공유하며, 특히 회의록 작성 시의 유용성을 강조하고 있습니다.
-- Gemini API에 최적화된 개발 베스트 프랙티스가 공유되며, 다양한 AI 모델을 조합하여 멀티모델 에이전트 팀을 구축하는 방법에 대한 논의가 활발히 이루어지고 있습니다.
+- 사용자들은 Gemini를 통해 영상 제작 및 자동화된 작업 흐름을 개선할 수 있는 다양한 프롬프트를 공유하고 있습니다.
+- AI 비서 기능이 크롬에 통합되면서, 여러 탭에서의 정보 통합 및 요약 기능이 사용자들에게 큰 호응을 얻고 있습니다.
+- Gemini와 Codex의 결합을 통해 게임 개발의 새로운 가능성이 열리고 있으며, 사용자들은 협업의 중요성을 강조하고 있습니다.
 
 ## 관련 도구/링크
-- [Gemini Voyager](https://www.threads.com/@thestack_ai/post/DVcvA74DwVH): 워터마크 없이 이미지를 다운로드할 수 있는 크롬 확장 프로그램
-- [Gemini API GitHub](https://www.threads.com/@aicoffeechat/post/DUtm8I2kwQ3): Gemini API에 최적화된 개발 베스트 프랙티스
+- [Gemini API GitHub](https://github.com)
+- [Gemini Voyager 크롬 확장 프로그램](https://www.threads.com/@thestack_ai/post/DVcvA74DwVH)
+- [OpenClaw 사용 가이드](https://www.threads.com/@choi.openai/post/DWWJUXyiPIR)
 
 ## 출처 노트 목록
+
 | 파일 | 저자 | 날짜 | 태그 |
 |------|------|------|------|
+| `261031_yousungkyu222_사용자는-Gemini를-통_ac607f.md` | @yousungkyu222 | 2026-12-05 | 쇼츠, 영상 편집, 프롬프트, Gemini |
 | `u260928_bobpooh_official_AI를-활용해-짧은-영상을_f26158.md` | @bobpooh_official | 2026-09-28 | 영상 제작, AI 툴, 프롬프트, Gemini |
 | `u260928_the_pcher_pt_구글의-Vids-앱에서-A_c6121b.md` | @the_pcher_pt | 2026-09-28 | AI영상, 구글, Vids, Gemini |
 | `u260517_bamtolai_Codex와-Gemini를_6784a5.md` | @bamtolai | 2026-05-17 | Codex, Gemini, 게임개발, 자동화 |

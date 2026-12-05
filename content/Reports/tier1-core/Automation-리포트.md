@@ -2,52 +2,54 @@
 report_id: automation
 topic: AI 자동화
 tier: tier1-core
-note_count: 174
-last_updated: "2026-10-15 06:00"
+note_count: 176
+last_updated: "2026-12-05 14:45"
 description: "AI 자동화 패턴·워크플로우 사례"
 ---
 
 # AI 자동화 트렌드 리포트
 
-> 노트 174개 기반 | 마지막 갱신: 2026-10-15 06:00
+> 노트 176개 기반 | 마지막 갱신: 2026-12-05 14:45
 
 # AI 자동화 리포트
 
 ## 개요
-AI 자동화는 다양한 산업에서 효율성을 극대화하고 인적 자원의 부담을 줄이는 중요한 기술로 자리 잡고 있습니다. 특히, 반복적인 작업을 자동화함으로써 기업과 개인 모두에게 시간과 비용 절감의 혜택을 제공합니다.
+AI 자동화는 다양한 산업에서 효율성을 높이고, 반복적인 작업을 줄이는 데 중요한 역할을 하고 있습니다. 특히, 최근의 기술 발전으로 인해 AI 도구들이 더 많은 작업을 자동으로 수행할 수 있게 되면서, 기업과 개인 모두에게 큰 변화가 일어나고 있습니다.
 
 ## 핵심 내용
-| 기능/개념 | 설명 |
-|------------|------|
-| 자막 자동 생성 | 영상 자막을 자동으로 생성하고 편집하는 툴 소개 |
-| 쇼핑 숏폼 제작 | Astra를 활용한 쇼핑 숏폼 기획 및 제작 자동화 |
-| 개인 비서 | 어사이드를 통한 업무 자동화 경험 공유 |
-| AI 브라우저 | Aside 브라우저의 자동화 기능 및 보안성 |
-| 앱 개발 자동화 | AI를 활용한 앱 개발 및 출시 과정 설명 |
-| 유튜브 자동화 | 오픈소스 툴을 통한 유튜브 영상 제작 자동화 |
-| 문서 업데이트 | AI 에이전트를 통한 자동 문서 업데이트 |
-| 루프 엔지니어링 | 반복 작업 관리 및 자동화 시스템 설계 |
+| 기능/개념/특징 | 설명 |
+|----------------|------|
+| **어사이드** | 클로드와 힉스필드를 사용하여 드라마 시나리오 및 영상을 자동 생성 |
+| **agent-desktop** | 오픈소스 도구로, AI 에이전트가 컴퓨터 전체를 조작 가능 |
+| **영상 자막 자동 생성** | 자막 작업을 자동으로 생성하고 편집하는 다양한 툴 소개 |
+| **Astra** | 쇼핑 숏폼 기획과 제작을 위한 자동화 도구 |
+| **Aside** | AI 브라우저로, 로그인된 웹사이트에서 작업 수행 |
+| **AI 앱 개발** | 자동화된 스크린샷 캡처 및 API 키 발급을 통한 앱 개발 |
+| **유튜브 자동화** | 오픈소스 툴을 통해 영상 제작의 효율성 향상 |
+| **Hermes** | AI 비서로, 업무 자동화 및 목표 관리 기능 제공 |
 
 ## 최신 동향
-- **2026-10-15**: 영상 자막 자동 생성 툴 소개 및 자막 작업 효율성 향상 관련 게시물 ([@early_ria](https://www.threads.com/@early_ria/post/DeT5KByIGwR))
-- **2026-10-15**: Astra를 활용한 쇼핑 숏폼 제작 방법 소개 ([@quitting_time_lab](https://www.threads.com/@quitting_time_lab/post/DeZtkMsjr9M))
-- **2026-09-28**: Aside for Windows 정식 출시, 다양한 자동화 기능 제공 ([@jjcreativeedu](https://www.threads.com/@jjcreativeedu/post/DdTHfCnGgVd))
-- **2026-09-28**: Aside를 통한 네이버 구매 리뷰 자동화 경험 공유 ([@iceofficer_hong](https://www.threads.com/@iceofficer_hong/post/DdSYNs_kefk))
+- **2026-12-05**: 어사이드와 클로드를 활용한 드라마 시나리오 자동 생성 경험 공유 ([원문](https://www.threads.com/@temny.art/post/DfuWKpdI8yr))
+- **2026-12-05**: agent-desktop 도구 공개, AI 에이전트가 컴퓨터 조작 가능 ([원문](https://www.threads.com/@choi.openai/post/DfKG3RbCXTs))
+- **2026-10-15**: 영상 자막 자동 생성 툴 소개 및 Astra를 활용한 쇼핑 숏폼 기획 ([원문](https://www.threads.com/@early_ria/post/DeT5KByIGwR), [원문](https://www.threads.com/@quitting_time_lab/post/DeZtkMsjr9M))
+- **2026-09-28**: Aside for Windows 정식 출시 ([원문](https://www.threads.com/@jjcreativeedu/post/DdTHfCnGgVd))
 
 ## 주요 인사이트
-- **사용자 경험**: 어사이드를 사용한 개인 비서의 편리함과 팀 사용의 어려움에 대한 논의가 활발함.
-- **효율성 강조**: 영상 제작 및 쇼핑 숏폼 제작에서 AI 도구 활용의 효율성이 강조되며, 사용자들이 경험을 공유하고 있음.
-- **자동화의 필요성**: 반복적인 작업을 줄이고 효율성을 높이기 위한 다양한 자동화 툴과 시스템에 대한 관심이 증가하고 있음.
+- 사용자들은 어사이드를 통해 다양한 업무를 자동화하며, 개인 비서로서의 역할에 대한 기대감을 표현하고 있습니다.
+- 영상 자막 자동화 툴에 대한 관심이 높아지고 있으며, 자막 작업의 효율성을 높이기 위한 다양한 팁이 공유되고 있습니다.
+- AI 에이전트와의 연동을 통한 마케팅 자동화가 주목받고 있으며, 오픈소스 툴을 활용한 접근법이 인기를 끌고 있습니다.
 
 ## 관련 도구/링크
-- [Aside](https://www.threads.com/@jjcreativeedu/post/DdTHfCnGgVd) - AI 브라우저
-- [Astra](https://www.threads.com/@quitting_time_lab/post/DeZtkMsjr9M) - 쇼핑 숏폼 제작 도구
-- [MiMo Code](https://www.threads.com/@h2smusic/post/Dav9nqMEwLv) - 무료 AI 코딩 도구
-- [video-use](https://www.threads.com/@life.of.haru/post/DatxJS6k7mi) - 영상 편집 자동화 툴
+- [Aside](https://www.threads.com/@ai_younggle_man/post/DbBPaLdk0X1)
+- [agent-desktop](https://www.threads.com/@choi.openai/post/DfKG3RbCXTs)
+- [Astra](https://www.threads.com/@quitting_time_lab/post/DeZtkMsjr9M)
+- [Crawl4AI](https://www.threads.com/@kyungpyo_lee/post/DYXG-l5E5Tt)
 
 ## 출처 노트 목록
 | 파일 | 저자 | 날짜 | 태그 |
 |------|------|------|------|
+| `261114_temny.art_어사이드를-사용하여-클로드_6f46f2.md` | @temny.art | 2026-12-05 | AI영상제작, 어사이드, 클로드, 자동화 |
+| `261031_choi.openai_오픈소스-도구-agent-_5f9d00.md` | @choi.openai | 2026-12-05 | AI, 오픈소스, agent-desktop, 자동화 |
 | `261010_early_ria_영상-자막을-자동으로-생성_c73a1d.md` | @early_ria | 2026-10-15 | 자막, 영상 편집, 자동화, 꿀팁 |
 | `261012_quitting_time_la_Astra를-활용한-쇼핑-_87414b.md` | @quitting_time_lab | 2026-10-15 | Astra, 쇼핑 숏폼, AI 도구, 자동화 |
 | `261014_jonghun__seo_어사이드라는-개인-비서를-_2462dd.md` | @jonghun__seo | 2026-10-15 | 어사이드, 업무 자동화, 개인 비서, 경험 공유 |
@@ -76,5 +78,3 @@ AI 자동화는 다양한 산업에서 효율성을 극대화하고 인적 자�
 | `u260517_bamtolai_Codex와-Gemini를_6784a5.md` | @bamtolai | 2026-05-17 | Codex, Gemini, 게임개발, 자동화 |
 | `u260511_tuberithm_클로드-AI와-유튜브-데이_250ae1.md` | @tuberithm | 2026-05-11 | 유튜브, AI, 데이터 분석, 콘텐츠 제작 |
 | `u260511_think.5x_CC-Switch를-사용하_dbf30b.md` | @think.5x | 2026-05-11 | AI 툴, 코딩, 자동화, 클라우드 |
-| `u260507_vyblor_OpenCode를-이용해-_5a2488.md` | @vyblor | 2026-05-07 | OpenCode, agents.md, AI, 프로그래밍 |
-| `u260507_chulmulking_AI-챗봇-Claude-O_de9dc1.md` | @chulmulking | 2026-05-07 | AI, Claude Opus, Cloudflare Workers, 텔레그램 |
