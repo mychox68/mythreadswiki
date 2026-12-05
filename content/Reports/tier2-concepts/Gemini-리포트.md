@@ -2,53 +2,50 @@
 report_id: gemini
 topic: Gemini
 tier: tier2-concepts
-note_count: 27
-last_updated: "2026-12-05 14:46"
+note_count: 28
+last_updated: "2026-12-05 14:59"
 description: "Google Gemini 계열 동향"
 ---
 
 # Gemini 트렌드 리포트
 
-> 노트 27개 기반 | 마지막 갱신: 2026-12-05 14:46
+> 노트 28개 기반 | 마지막 갱신: 2026-12-05 14:59
 
 # Gemini 동향 리포트
 
 ## 개요
-Google Gemini는 최신 AI 기술을 활용하여 다양한 작업을 자동화하고 효율성을 높이는 도구입니다. 특히 영상 제작, 파일 생성, 게임 개발 등 여러 분야에서의 활용 가능성이 주목받고 있어, AI 기술의 발전과 함께 Gemini의 중요성이 더욱 커지고 있습니다.
+Google의 Gemini는 AI 기술의 발전을 통해 다양한 콘텐츠 제작 및 자동화 작업을 지원하는 플랫폼입니다. 특히, 숏폼 콘텐츠와 영상 제작, 게임 개발 등 여러 분야에서 Gemini의 활용 가능성이 주목받고 있습니다.
 
 ## 핵심 내용
-
-| 기능/개념       | 설명                                                         |
-|------------------|--------------------------------------------------------------|
-| 영상 제작        | 12개의 프롬프트를 통해 쇼츠 영상 제작 지원                |
-| AI 비서          | 크롬 브라우저에 통합된 AI 비서 기능으로 정보 요약 및 작업 지원 |
-| 파일 생성        | 다양한 파일 형식(PDF, .docx 등) 생성 및 다운로드 가능      |
-| 게임 개발        | Codex와 협업하여 브라우저에서 게임 개발 가능                |
-| 무료 영상 생성   | Vids 앱에서 AI 영상을 무료로 생성할 수 있는 기능 제공       |
-| 자동화           | 회의록 작성 및 자료 기반 콘텐츠 생성 자동화 지원            |
+| 기능/개념/특징          | 설명                                                         |
+|-----------------------|------------------------------------------------------------|
+| 숏폼 콘텐츠 기획       | 효과적인 프롬프트를 통해 제품 선정 및 멀티모달 활용 가능   |
+| 영상 제작              | 12개의 프롬프트를 활용하여 쇼츠 영상 제작 지원            |
+| AI 영상 생성          | Vids 앱에서 무료로 AI 영상을 생성할 수 있는 기능 제공      |
+| 파일 생성              | 다양한 파일 형식(PDF, .docx 등)을 생성하고 다운로드 가능  |
+| AI 비서 기능          | Chrome 브라우저에 통합된 AI 비서 기능으로 정보 요약 지원   |
+| 자동화 및 협업        | Codex와 Gemini를 활용한 게임 개발 및 자동화된 워크플로우 지원 |
 
 ## 최신 동향
-
-- **2026-12-05**: Gemini를 통해 12개의 프롬프트를 활용하여 쇼츠 영상을 제작할 수 있는 기능 발표. [원문](https://www.threads.com/@yousungkyu222/post/DfJSJuAoOEO)
-- **2026-09-28**: AI를 활용한 짧은 영상 제작 방법 소개 및 프롬프트 제안. [원문](https://www.threads.com/@bobpooh_official/post/DdUulumE-Km)
-- **2026-09-28**: Gemini Omni 1.1 Flash 업데이트로 장면 연장 및 클립 길이 맞춤 기능 추가. [원문](https://www.threads.com/@the_pcher_pt/post/DdxUW8lH5O1)
-- **2026-05-05**: 다양한 파일 형식 생성 기능 출시. [원문](https://www.threads.com/@choi.openai/post/DX4LEAVD042)
-- **2026-04-22**: 크롬 브라우저에 AI 비서 기능 도입. [원문](https://www.threads.com/@choi.openai/post/DXXpVodE8Y6)
+- **2026-12-05**: Gemini를 활용한 숏폼 콘텐츠 기획을 위한 효과적인 프롬프트 5가지 소개 ([원문](https://www.threads.com/@quitting_time_lab/post/DerQpi9DX2P))
+- **2026-12-05**: 12개의 프롬프트를 활용하여 쇼츠 영상 제작 가능성 언급 ([원문](https://www.threads.com/@yousungkyu222/post/DfJSJuAoOEO))
+- **2026-09-28**: 구글의 Vids 앱에서 AI 영상을 무료로 생성할 수 있는 기능 추가 ([원문](https://www.threads.com/@the_pcher_pt/post/DdxUW8lH5O1))
+- **2026-05-05**: Gemini 앱에서 다양한 파일 형식 생성 및 다운로드 기능 출시 ([원문](https://www.threads.com/@choi.openai/post/DX4LEAVD042))
+- **2026-04-22**: Chrome 브라우저에 AI 비서 기능인 'Gemini in Chrome' 도입 ([원문](https://www.threads.com/@choi.openai/post/DXXpVodE8Y6))
 
 ## 주요 인사이트
-- 사용자들은 Gemini를 통해 영상 제작 및 자동화된 작업 흐름을 개선할 수 있는 다양한 프롬프트를 공유하고 있습니다.
-- AI 비서 기능이 크롬에 통합되면서, 여러 탭에서의 정보 통합 및 요약 기능이 사용자들에게 큰 호응을 얻고 있습니다.
-- Gemini와 Codex의 결합을 통해 게임 개발의 새로운 가능성이 열리고 있으며, 사용자들은 협업의 중요성을 강조하고 있습니다.
+- 사용자들은 Gemini를 통해 숏폼 콘텐츠 제작 시 프롬프트 활용을 통해 효율성을 높일 수 있다는 의견을 공유하고 있습니다.
+- AI 영상 생성 기능이 무료로 제공됨에 따라, 더 많은 사용자들이 영상 제작에 Gemini를 활용할 것으로 예상됩니다.
+- 다양한 파일 형식 지원과 AI 비서 기능의 도입은 작업의 효율성을 크게 향상시킬 것으로 기대됩니다.
 
 ## 관련 도구/링크
 - [Gemini API GitHub](https://github.com)
-- [Gemini Voyager 크롬 확장 프로그램](https://www.threads.com/@thestack_ai/post/DVcvA74DwVH)
-- [OpenClaw 사용 가이드](https://www.threads.com/@choi.openai/post/DWWJUXyiPIR)
+- [Gemini 공식 문서](https://www.threads.com)
 
 ## 출처 노트 목록
-
 | 파일 | 저자 | 날짜 | 태그 |
 |------|------|------|------|
+| `261019_quitting_time_la_Gemini를-활용한-숏폼_472481.md` | @quitting_time_lab | 2026-12-05 | AI, Gemini, 숏폼, 콘텐츠 기획 |
 | `261031_yousungkyu222_사용자는-Gemini를-통_ac607f.md` | @yousungkyu222 | 2026-12-05 | 쇼츠, 영상 편집, 프롬프트, Gemini |
 | `u260928_bobpooh_official_AI를-활용해-짧은-영상을_f26158.md` | @bobpooh_official | 2026-09-28 | 영상 제작, AI 툴, 프롬프트, Gemini |
 | `u260928_the_pcher_pt_구글의-Vids-앱에서-A_c6121b.md` | @the_pcher_pt | 2026-09-28 | AI영상, 구글, Vids, Gemini |
